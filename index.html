@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios 2</title>
+</head>
+<body>
+    <h1>Formularios 2 tipos de imputs (campos)</h1>
+    <fieldset>
+        <legend>Datos</legend>
+
+    <form action="procesa.php" method="post">
+    <p>
+        <label for="nom">Nombre</label>
+        <input type="text" maxlength="6" 
+        name="nombre" id="nom">
+    </p>
+    <p>
+        <label for="contra">Contraseña</label>
+        <input type="password" maxlength="6" 
+        name="Contraseña" id="contra">
+    
+    
+    </p>
+    <p>
+        Género:
+        <label for="Hombre">Hombre</label>
+        <input type="radio" name="Genero" value="H" id="Hombre">
+
+        <label for="Mujer">Mujer</label>
+        <input type="radio" name="Genero" value="M" id="Mujer">
+    </p>
+    <p>
+        <label for="Fumador">Fumador</label>
+        <input type="checkbox" name="Fumador"
+        id="Fumador">
+    </p>
+    </fieldset>
+    <p>
+        <label for="Provincia">Provincia</label>
+        <select name="Provincia" id="Provincia">
+            <option value="cr">Ciudad Real</option>
+            <option value="tol">Toledo</option>
+            <option value="gua">Guadalajara</option>
+            <option value="alb">Albacete</option>
+            <option value="cue">Cuenca</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="Obs">Observaciones</label>
+        <textarea name="Obs" id="Obs">
+        </textarea>
+    </p>
+    <p>
+        <label for="Color">Color Uniforme</label>
+        <input type="color" name="Color" id="Color">
+    </p>
+    <p>
+        <label for="fecha_nacimiento">Fecha de nacimiento</label>
+        <input type="date" name="fecha_nacimiento" id="fecha_nacimiento">
+    </p>
+    <p>
+        Edad
+        <input type="number" name="Edad" min="1" max="100"
+        value="1">
+    </p>
+    <p>
+        <label for="@">Email</label>
+        <input type="email" name="@"
+        id="@">
+    </p>
+    <p>
+        <label for="Subida">Subir Archivo</label>
+        <input type="file" name="Subida" id="Subida">
+    </p>
+<!--Botones de envio y reseteo-->
+    <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar campos">
+    </p>
+    </form>
+</body>
+</html>
